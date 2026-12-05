@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎈 Toontown Online — HTML Port
+# Toontown Online — HTML Port
 
 *Classic Toontown Online, playable right in your browser.*
 
@@ -12,7 +12,7 @@
 
 </div>
 
-## 🚀 Play
+## Play
 
 Open `index.html` in your browser, or run a local server:
 
